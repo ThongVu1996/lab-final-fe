@@ -84,7 +84,7 @@ function App() {
 
     try {
       // Lưu ý: Nếu chạy Docker, URL có thể cần đổi thành localhost:8000
-      const res = await axios.post('http://127.0.0.1:8000/api/login', formData);
+      const res = await axios.post('https://dr.thongdev.site/api/login', formData);
       alert("Đăng nhập thành công!");
       console.log(res.data);
     } catch (err: any) {
